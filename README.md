@@ -126,6 +126,7 @@ this is dsa leetcode questions
 | [0050-powx-n](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0189-rotate-array) |
+| [0509-fibonacci-number](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0509-fibonacci-number) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [3024-type-of-triangle](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/3024-type-of-triangle) |
 ## Sorting
@@ -273,6 +274,7 @@ this is dsa leetcode questions
 | [0392-is-subsequence](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0509-fibonacci-number](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0509-fibonacci-number) |
 ## Counting
 |  |
 | ------- |
@@ -302,6 +304,7 @@ this is dsa leetcode questions
 | [0050-powx-n](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0509-fibonacci-number](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0509-fibonacci-number) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -311,4 +314,8 @@ this is dsa leetcode questions
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0148-sort-list) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
