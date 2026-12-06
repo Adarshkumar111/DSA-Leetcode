@@ -49,6 +49,7 @@ this is dsa leetcode questions
 | [0075-sort-colors](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0189-rotate-array) |
@@ -219,11 +220,13 @@ this is dsa leetcode questions
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0090-subsets-ii) |
 | [0401-binary-watch](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0401-binary-watch) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0190-reverse-bits) |
 | [0401-binary-watch](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0401-binary-watch) |
