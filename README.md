@@ -45,6 +45,7 @@ this is dsa leetcode questions
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0035-search-insert-position) |
 | [0046-permutations](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0051-n-queens) |
 | [0064-minimum-path-sum](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0075-sort-colors) |
@@ -221,6 +222,7 @@ this is dsa leetcode questions
 |  |
 | ------- |
 | [0046-permutations](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0090-subsets-ii) |
 | [0401-binary-watch](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0401-binary-watch) |
@@ -328,4 +330,8 @@ this is dsa leetcode questions
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0509-fibonacci-number) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Adarshkumar111/DSA-Leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
